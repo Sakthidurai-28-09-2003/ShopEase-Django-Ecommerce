@@ -1,0 +1,200 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ category.name }} - ShopEase</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="/" class="logo">
+            ShopEase
+        </a>
+
+        <form method="GET" action="{% url 'search' %}" class="search-form">
+            <input
+                type="text"
+                name="q"
+                class="search-input"
+                placeholder="Search for products, brands and more"
+                value="{{ query|default:'' }}">
+            <button type="submit" class="search-btn">
+                🔍
+            </button>
+        </form>
+
+        <div class="header-links">
+
+            <a href="{% url 'download_app' %}">Download App</a>
+            <a href="{% url 'supplier' %}">Become a Supplier</a>
+            <a href="{% url 'help' %}">Help</a>
+
+            <a href="{% url 'login' %}" class="header-login">
+                👤 Login
+            </a>
+
+            <a href="{% url 'cart' %}" class="cart">
+                🛒 Cart
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <nav class="category-nav">
+
+        <a href="/">Home</a>
+
+        {% for item in category.products.all %}
+
+        {% endfor %}
+
+    </nav>
+
+
+    <main class="section">
+
+        <div class="section-heading">
+
+            <h2>
+                {{ category.name }}
+            </h2>
+
+            <a href="/">
+                ← Back to Home
+            </a>
+
+        </div>
+
+
+        <div class="product-grid">
+
+            {% for product in products %}
+
+            <a href="{% url 'product_detail' product.id %}" class="product-card">
+
+                <div class="product-image">
+
+                    {% if product.image %}
+
+                        <img
+                            src="{{ product.image.url }}"
+                            alt="{{ product.name }}"
+                        >
+
+                    {% else %}
+
+                        <span>🛍️</span>
+
+                    {% endif %}
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <h3>
+                        {{ product.name }}
+                    </h3>
+
+                    <div class="rating">
+
+                        ⭐ {{ product.rating }}
+
+                        <span>
+                            ({{ product.reviews }})
+                        </span>
+
+                    </div>
+
+
+                    <div class="price-row">
+
+                        <strong>
+                            ₹{{ product.price }}
+                        </strong>
+
+                        <del>
+                            ₹{{ product.original_price }}
+                        </del>
+
+                        <span class="discount">
+                            {{ product.discount }}% OFF
+                        </span>
+
+                    </div>
+
+
+                    <p class="delivery">
+                        Free Delivery
+                    </p>
+
+                </div>
+
+            </a>
+
+            {% empty %}
+
+            <div class="empty-products">
+
+                <h3>
+                    No products available
+                </h3>
+
+                <p>
+                    There are currently no products in this category.
+                </p>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>ShopEase</h2>
+
+                <p>
+                    Your everyday online marketplace.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 ShopEase. All rights reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

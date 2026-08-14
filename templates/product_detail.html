@@ -1,0 +1,148 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ product.name }} - ShopEase</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="/" class="logo">
+        ShopEase
+    </a>
+
+    <form method="GET" action="{% url 'search' %}" class="search-form">
+            <input
+                type="text"
+                name="q"
+                class="search-input"
+                placeholder="Search for products, brands and more"
+                value="{{ query|default:'' }}">
+            <button type="submit" class="search-btn">
+                🔍
+            </button>
+        </form>
+
+    <div class="header-links">
+        <a href="{% url 'download_app' %}">Download App</a>
+        <a href="{% url 'supplier' %}">Become a Supplier</a>
+        <a href="{% url 'help' %}">Help</a>
+        <a href="{% url 'login' %}">👤 Login</a>
+        <a href="{% url 'cart' %}">🛒 Cart</a>
+    </div>
+
+</header>
+
+
+<main class="product-detail-page">
+
+    <div class="product-detail-image">
+
+        {% if product.image %}
+
+            <img
+                src="{{ product.image.url }}"
+                alt="{{ product.name }}"
+            >
+
+        {% else %}
+
+            <div class="category-placeholder">
+                🛍️
+            </div>
+
+        {% endif %}
+
+    </div>
+
+
+    <div class="product-detail-info">
+
+        <h1>
+            {{ product.name }}
+        </h1>
+
+        <div class="rating">
+            ⭐ {{ product.rating }}
+            <span>({{ product.reviews }} reviews)</span>
+        </div>
+
+        <div class="detail-price">
+
+            <strong>
+                ₹{{ product.price }}
+            </strong>
+
+            <del>
+                ₹{{ product.original_price }}
+            </del>
+
+            <span>
+                {{ product.discount }}% OFF
+            </span>
+
+        </div>
+
+        <p class="delivery">
+            🚚 Free Delivery
+        </p>
+
+        <hr>
+
+        <h3>Product Details</h3>
+
+        <p class="description">
+            {{ product.description }}
+        </p>
+
+        <p>
+            <strong>Available Stock:</strong>
+            {{ product.stock }}
+        </p>
+
+        <div class="product-buttons">
+
+    <a href="{% url 'add_to_cart' product.id %}" class="cart-btn">
+        Add to Cart
+    </a>
+
+    <a href="{% url 'checkout' %}" class="buy-btn">
+        Buy Now
+    </a>
+
+</div>
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h2>ShopEase</h2>
+            <p>Your everyday online marketplace.</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 ShopEase. All rights reserved.
+    </div>
+
+</footer>
+
+</body>
+</html>

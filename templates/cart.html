@@ -1,0 +1,159 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart - ShopEase</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="/" class="logo">
+        ShopEase
+    </a>
+
+    <div class="header-links">
+
+        <a href="/">Home</a>
+
+        <a href="/cart/">
+            🛒 Cart
+        </a>
+
+    </div>
+
+</header>
+
+
+<main class="cart-page">
+
+    <h1>
+        Your Shopping Cart
+    </h1>
+
+
+    {% if cart_items %}
+
+        <div class="cart-items">
+
+            {% for item in cart_items %}
+
+                <div class="cart-item">
+
+                    <div class="cart-item-image">
+
+                        {% if item.product.image %}
+
+                            <img
+                                src="{{ item.product.image.url }}"
+                                alt="{{ item.product.name }}"
+                            >
+
+                        {% else %}
+
+                            <span>🛍️</span>
+
+                        {% endif %}
+
+                    </div>
+
+
+                    <div class="cart-item-info">
+
+                        <h2>
+                            {{ item.product.name }}
+                        </h2>
+
+                        <p>
+                            ₹{{ item.product.price }}
+                        </p>
+
+                        <div class="quantity-control">
+
+                    <a href="{% url 'decrease_quantity' item.id %}">
+                        −
+                    </a>
+
+                    <span>
+                        {{ item.quantity }}
+                    </span>
+
+                    <a href="{% url 'increase_quantity' item.id %}">
+                        +
+                    </a>
+
+                </div>
+
+                
+
+                        <strong>
+                            ₹{{ item.total_price }}
+                        </strong>
+
+                        <br><br>
+
+                        <a href="{% url 'remove_from_cart' item.id %}">
+                            ❌ Remove
+                        </a>
+
+                    </div>
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+
+        <div class="cart-summary">
+
+            <h2>
+                Cart Total
+            </h2>
+
+            <h1>
+                ₹{{ total }}
+            </h1>
+
+            <a href="{% url 'checkout' %}" class="buy-now-btn">
+                Proceed to Checkout
+            </a>
+
+        </div>
+
+
+    {% else %}
+
+        <div class="empty-products">
+
+            <h2>
+                Your cart is empty
+            </h2>
+
+            <p>
+                Add some products to your cart.
+            </p>
+
+            <a href="/" class="buy-now-btn">
+                Continue Shopping
+            </a>
+
+        </div>
+
+    {% endif %}
+
+</main>
+
+</body>
+</html>

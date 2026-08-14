@@ -1,0 +1,97 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Results</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        ShopEase
+    </div>
+
+    <form method="GET" action="{% url 'search' %}" class="search-form">
+        <input
+            type="text"
+            name="q"
+            class="search-input"
+            value="{{ query }}"
+            placeholder="Search products..."
+        >
+
+        <button type="submit" class="search-btn">
+            🔍
+        </button>
+    </form>
+
+</header>
+
+<div class="search-container">
+
+    <h2 class="search-title">
+        Search Results for "{{ query }}"
+    </h2>
+
+    <div class="product-grid">
+
+        {% for product in products %}
+
+        <a href="{% url 'product_detail' product.id %}" class="product-card">
+
+            {% if product.image %}
+                <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            {% endif %}
+
+            <h3>{{ product.name }}</h3>
+
+            <p>₹{{ product.price }}</p>
+
+        </a>
+
+        {% empty %}
+
+        <h3>No products found</h3>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+<div class="section">
+
+    <h2>Recommended Products</h2>
+
+    <div class="product-grid">
+
+        {% for product in related_products %}
+
+        <a href="{% url 'product_detail' product.id %}" class="product-card">
+
+            <div class="product-image">
+
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+                {% endif %}
+
+            </div>
+
+            <div class="product-info">
+                <h3>{{ product.name }}</h3>
+                <p>₹{{ product.price }}</p>
+            </div>
+
+        </a>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

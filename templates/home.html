@@ -1,0 +1,407 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Online Shopping</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <form method="GET" action="{% url 'search' %}" class="search-form">
+            <input
+                type="text"
+                name="q"
+                class="search-input"
+                placeholder="Search for products, brands and more"
+                value="{{ query|default:'' }}">
+            <button type="submit" class="search-btn">
+                🔍
+            </button>
+        </form>
+
+        <div class="header-links">
+
+            <a href="{% url 'download_app' %}">
+                Download App
+            </a>
+
+            <a href="{% url 'supplier' %}">
+                Become a Supplier
+            </a>
+
+            <a href="{% url 'help' %}">
+                Help
+            </a>
+
+            {% if user.is_authenticated %}
+
+                <span>
+                    Hello, {{ user.username }}
+                </span>
+
+                <a href="{% url 'logout' %}">
+                    Logout
+                </a>
+
+            {% else %}
+
+                <a href="{% url 'login' %}" class="header-login">
+                    👤 Login
+                </a>
+
+            {% endif %}
+
+            <a href="{% url 'cart' %}" class="cart">
+                🛒 Cart ({{ cart_count }})
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CATEGORY NAVIGATION -->
+
+    <nav class="category-nav">
+
+        {% for category in categories %}
+            <a href="{% url 'category' category.id %}">
+                {{ category.name }}
+            </a>
+        {% endfor %}
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-small">
+                TRENDING COLLECTION
+            </p>
+
+            <h1>
+                Everything you love,<br>
+                at prices you'll love.
+            </h1>
+
+            <p>
+                Discover thousands of products from trusted sellers.
+            </p>
+
+            <button>
+                Shop Now
+            </button>
+
+        </div>
+
+        <div class="hero-design">
+
+            <div class="hero-circle circle-one"></div>
+            <div class="hero-circle circle-two"></div>
+
+            <div class="hero-product">
+                🛍️
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRUST FEATURES -->
+
+    <section class="features">
+
+        <div>
+            <span>🚚</span>
+            <div>
+                <strong>Free Delivery</strong>
+                <small>On selected products</small>
+            </div>
+        </div>
+
+        <div>
+            <span>💰</span>
+            <div>
+                <strong>Best Prices</strong>
+                <small>Affordable products</small>
+            </div>
+        </div>
+
+        <div>
+            <span>🔒</span>
+            <div>
+                <strong>Secure Payments</strong>
+                <small>100% secure checkout</small>
+            </div>
+        </div>
+
+        <div>
+            <span>↩️</span>
+            <div>
+                <strong>Easy Returns</strong>
+                <small>Simple return policy</small>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <h2>
+                Shop By Category
+            </h2>
+
+            <a href="#">
+                View All →
+            </a>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            {% for category in categories %}
+
+            <a href="{% url 'category' category.id %}" class="category-card">
+
+                {% if category.image %}
+
+                    <img
+                        src="{{ category.image.url }}"
+                        alt="{{ category.name }}"
+                    >
+
+                {% else %}
+
+                    <div class="category-placeholder">
+                        🛍️
+                    </div>
+
+                {% endif %}
+
+                <h3>{{ category.name }}</h3>
+
+            </a>
+
+            {% empty %}
+
+            <div class="empty-message">
+                Categories will appear here.
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+
+<section class="section">
+
+    {% if query %}
+
+        <div class="section-heading">
+            <h2>
+                Search Results for "{{ query }}"
+            </h2>
+        </div>
+
+    {% else %}
+
+        <div class="section-heading">
+
+            <h2>
+                Trending Products
+            </h2>
+
+            <a href="#">
+                View All →
+            </a>
+
+        </div>
+
+    {% endif %}
+
+            <a href="#">
+                View All →
+            </a>
+
+        </div>
+
+
+        <div class="product-grid">
+
+            {% for product in products %}
+
+            <a href="{% url 'product_detail' product.id %}" class="product-card">
+
+                <div class="product-image">
+
+                    {% if product.image %}
+
+                        <img src="{{ product.image.url }}" alt="{{ product.name }}">
+
+                    {% else %}
+
+                        <span>🛍️</span>
+
+                    {% endif %}
+
+                    <button class="wishlist">
+                        ♡
+                    </button>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <h3>
+                        {{ product.name }}
+                    </h3>
+
+                    <div class="rating">
+
+                        ⭐ {{ product.rating }}
+
+                        <span>
+                            ({{ product.reviews }})
+                        </span>
+
+                    </div>
+
+                    <div class="price-row">
+
+                        <strong>
+                            ₹{{ product.price }}
+                        </strong>
+
+                        <del>
+                            ₹{{ product.original_price }}
+                        </del>
+
+                        <span class="discount">
+                            {{ product.discount }}% OFF
+                        </span>
+
+                    </div>
+
+                    <p class="delivery">
+                        Free Delivery
+                    </p>
+
+                </div>
+
+            </a>
+
+            {% empty %}
+
+            <div class="empty-products">
+
+                <h3>No products yet</h3>
+
+                <p>
+                    Add products from the Django Admin panel.
+                </p>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>ShopEase</h2>
+
+                <p>
+                    Your everyday online marketplace.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Shop</h4>
+
+                <a href="#">Women</a>
+                <a href="#">Men</a>
+                <a href="#">Kids</a>
+                <a href="#">Beauty</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>Help</h4>
+
+                <a href="#">Contact Us</a>
+                <a href="#">Returns</a>
+                <a href="#">Shipping</a>
+                <a href="#">FAQs</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>Follow Us</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 ShopEase. All rights reserved.
+
+        </div>
+
+    </footer>
+
+    
+
+</body>
+</html>

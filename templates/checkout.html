@@ -1,0 +1,31 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+
+<h1>Checkout</h1>
+
+<form method="POST" class="checkout-form">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="Name" required class="Checkout-input">
+    <br><br>
+
+    <input type="text" name="phone" placeholder="Phone" required class="Checkout-input">
+    <br><br>
+
+    <textarea name="address" placeholder="Address" class="Checkout-textarea"></textarea>
+    <br><br>
+
+    <h2>Total: ₹{{ total }}</h2>
+
+    <button type="submit" class="place-order-btn">
+        Place Order
+    </button>
+</form>
