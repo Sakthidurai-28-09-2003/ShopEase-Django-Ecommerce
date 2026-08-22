@@ -1,0 +1,718 @@
+[
+{
+  "model": "my.category",
+  "pk": 1,
+  "fields": {
+    "name": "Women Ethnic",
+    "image": "categories/cat-women_ethnic.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 2,
+  "fields": {
+    "name": "Women Western",
+    "image": "categories/cat-women_westrn.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 3,
+  "fields": {
+    "name": "Men",
+    "image": "categories/cat-men.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 4,
+  "fields": {
+    "name": "Kids",
+    "image": "categories/cat-kids.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 5,
+  "fields": {
+    "name": "Home & Kitchen",
+    "image": "categories/cat-home.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 6,
+  "fields": {
+    "name": "Beauty",
+    "image": "categories/cat-beauty.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 7,
+  "fields": {
+    "name": "Jewellery",
+    "image": "categories/cat-jewellery.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 8,
+  "fields": {
+    "name": "Bags & Footwear",
+    "image": "categories/cat-bagsfw.jpeg"
+  }
+},
+{
+  "model": "my.category",
+  "pk": 9,
+  "fields": {
+    "name": "Electronics",
+    "image": "categories/cat-electronics.jpeg"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "Women's Floral Printed Kurti",
+    "description": "Beautiful floral printed kurti made with comfortable fabric. Perfect for casual and everyday wear.",
+    "price": "499.00",
+    "original_price": "999.00",
+    "discount": 50,
+    "image": "products/Womens_Floral_Printed_Kurti.jpeg",
+    "rating": "4.3",
+    "reviews": 128,
+    "stock": 50,
+    "created_at": "2026-08-11T06:16:12.233Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 2,
+  "fields": {
+    "category": 2,
+    "name": "Women's Casual Summer Dress",
+    "description": "Stylish and comfortable casual dress for everyday outings.",
+    "price": "699.00",
+    "original_price": "1299.00",
+    "discount": 46,
+    "image": "products/Womens_Casual_Summer_Dress.jpeg",
+    "rating": "4.6",
+    "reviews": 245,
+    "stock": 35,
+    "created_at": "2026-08-11T06:21:36.876Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 3,
+  "fields": {
+    "category": 3,
+    "name": "Men's Casual Cotton Shirt",
+    "description": "Comfortable cotton casual shirt suitable for everyday wear.",
+    "price": "549.00",
+    "original_price": "999.00",
+    "discount": 45,
+    "image": "products/images.jpeg",
+    "rating": "4.4",
+    "reviews": 189,
+    "stock": 60,
+    "created_at": "2026-08-11T06:27:16.973Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 4,
+  "fields": {
+    "category": 4,
+    "name": "Kids casual wears",
+    "description": "Comfortable cotton casual shirt suitable for kids.",
+    "price": "380.00",
+    "original_price": "800.00",
+    "discount": 52,
+    "image": "products/kids_casual_wear.jpeg",
+    "rating": "4.2",
+    "reviews": 300,
+    "stock": 25,
+    "created_at": "2026-08-11T06:32:11.003Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 5,
+  "fields": {
+    "category": 8,
+    "name": "Women's Stylish Handbag",
+    "description": "Elegant everyday handbag with spacious compartments.",
+    "price": "399.00",
+    "original_price": "799.00",
+    "discount": 50,
+    "image": "products/Womens_stylish_handbag.jpeg",
+    "rating": "4.2",
+    "reviews": 94,
+    "stock": 40,
+    "created_at": "2026-08-11T06:37:10.962Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 6,
+  "fields": {
+    "category": 9,
+    "name": "Wireless Bluetooth Earbuds",
+    "description": "Compact wireless earbuds with clear sound and comfortable fit.",
+    "price": "799.00",
+    "original_price": "1499.00",
+    "discount": 47,
+    "image": "products/Wireless_Bluetooth_Earbuds.jpeg",
+    "rating": "4.7",
+    "reviews": 521,
+    "stock": 45,
+    "created_at": "2026-08-11T06:39:31.275Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 7,
+  "fields": {
+    "category": 1,
+    "name": "Floral Printed Kurti",
+    "description": "Elegant floral printed kurti made with soft breathable fabric for daily wear.",
+    "price": "799.00",
+    "original_price": "1499.00",
+    "discount": 50,
+    "image": "products/Womens_Floral_Printed_Kurti_5iNiwDQ.jpeg",
+    "rating": "4.2",
+    "reviews": 78,
+    "stock": 125,
+    "created_at": "2026-08-13T05:57:32.879Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 8,
+  "fields": {
+    "category": 1,
+    "name": "Cotton Saree",
+    "description": "Lightweight cotton saree with premium quality finish and stylish design.",
+    "price": "1199.00",
+    "original_price": "2499.00",
+    "discount": 52,
+    "image": "products/Cotton_Saree.jpeg",
+    "rating": "4.6",
+    "reviews": 109,
+    "stock": 60,
+    "created_at": "2026-08-13T05:59:24.767Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 9,
+  "fields": {
+    "category": 1,
+    "name": "Embroidered Salwar Suit",
+    "description": "Beautiful embroidered salwar suit suitable for festivals and special occasions.",
+    "price": "1499.00",
+    "original_price": "2999.00",
+    "discount": 50,
+    "image": "products/Embroidered_Salwar_Suit.jpeg",
+    "rating": "4.1",
+    "reviews": 54,
+    "stock": 100,
+    "created_at": "2026-08-13T06:01:06.385Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 10,
+  "fields": {
+    "category": 1,
+    "name": "Anarkali Gown",
+    "description": "Premium Anarkali gown with elegant design and comfortable fit.",
+    "price": "1899.00",
+    "original_price": "3499.00",
+    "discount": 46,
+    "image": "products/Anarkali_Gown.jpeg",
+    "rating": "4.7",
+    "reviews": 167,
+    "stock": 90,
+    "created_at": "2026-08-13T06:02:39.524Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 11,
+  "fields": {
+    "category": 2,
+    "name": "Women's Casual Summer Dress",
+    "description": "Stylish summer dress perfect for casual outings and vacations.",
+    "price": "799.00",
+    "original_price": "1499.00",
+    "discount": 50,
+    "image": "products/Womens_Casual_Summer_Dress2.jpeg",
+    "rating": "3.9",
+    "reviews": 75,
+    "stock": 10,
+    "created_at": "2026-08-13T06:04:26.581Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 12,
+  "fields": {
+    "category": 2,
+    "name": "Skinny Fit Jeans",
+    "description": "Stretchable skinny fit jeans designed for all-day comfort.",
+    "price": "1299.00",
+    "original_price": "2499.00",
+    "discount": 50,
+    "image": "products/Skinny_Fit_Jeans.jpeg",
+    "rating": "4.7",
+    "reviews": 135,
+    "stock": 200,
+    "created_at": "2026-08-13T06:06:04.359Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 13,
+  "fields": {
+    "category": 2,
+    "name": "Oversized T-Shirt",
+    "description": "Trendy oversized t-shirt with soft cotton fabric.",
+    "price": "499.00",
+    "original_price": "999.00",
+    "discount": 50,
+    "image": "products/Oversized_T-Shirt.jpeg",
+    "rating": "4.9",
+    "reviews": 109,
+    "stock": 100,
+    "created_at": "2026-08-13T06:07:50.053Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 14,
+  "fields": {
+    "category": 2,
+    "name": "Crop Top",
+    "description": "Fashionable crop top suitable for everyday styling.",
+    "price": "599.00",
+    "original_price": "1199.00",
+    "discount": 50,
+    "image": "products/Crop_Top.jpeg",
+    "rating": "3.8",
+    "reviews": 245,
+    "stock": 12,
+    "created_at": "2026-08-13T06:09:16.475Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 15,
+  "fields": {
+    "category": 3,
+    "name": "Formal Shirt",
+    "description": "Perfect formal shirt for office and business occasions.",
+    "price": "1099.00",
+    "original_price": "2199.00",
+    "discount": 50,
+    "image": "products/Formal_Shirt.jpeg",
+    "rating": "4.0",
+    "reviews": 57,
+    "stock": 300,
+    "created_at": "2026-08-13T06:11:01.239Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 16,
+  "fields": {
+    "category": 3,
+    "name": "Running Shoes",
+    "description": "Lightweight running shoes with cushioned sole.",
+    "price": "999.00",
+    "original_price": "1999.00",
+    "discount": 50,
+    "image": "products/Running_Shoes.jpeg",
+    "rating": "4.9",
+    "reviews": 456,
+    "stock": 120,
+    "created_at": "2026-08-13T06:12:37.986Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 17,
+  "fields": {
+    "category": 3,
+    "name": "Men's Watch",
+    "description": "Stylish analog watch with premium finish.",
+    "price": "1299.00",
+    "original_price": "2499.00",
+    "discount": 50,
+    "image": "products/Mens_Watch.jpeg",
+    "rating": "4.5",
+    "reviews": 124,
+    "stock": 45,
+    "created_at": "2026-08-13T06:15:06.119Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 18,
+  "fields": {
+    "category": 4,
+    "name": "Kids Casual Wear Set",
+    "description": "Comfortable kids clothing set made with soft fabric.",
+    "price": "699.00",
+    "original_price": "1199.00",
+    "discount": 50,
+    "image": "products/Kids_Casual_Wear_Set.jpeg",
+    "rating": "3.7",
+    "reviews": 123,
+    "stock": 98,
+    "created_at": "2026-08-13T06:16:53.808Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 19,
+  "fields": {
+    "category": 4,
+    "name": "School Backpack",
+    "description": "Spacious school backpack with multiple compartments.",
+    "price": "899.00",
+    "original_price": "1799.00",
+    "discount": 45,
+    "image": "products/School_Backpack.jpeg",
+    "rating": "4.7",
+    "reviews": 123,
+    "stock": 87,
+    "created_at": "2026-08-13T06:18:37.318Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 20,
+  "fields": {
+    "category": 4,
+    "name": "Toy Racing Car",
+    "description": "Durable toy racing car loved by children.",
+    "price": "699.00",
+    "original_price": "1200.00",
+    "discount": 50,
+    "image": "products/Toy_Racing_Car.jpeg",
+    "rating": "5.0",
+    "reviews": 143,
+    "stock": 455,
+    "created_at": "2026-08-13T06:20:13.966Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 21,
+  "fields": {
+    "category": 5,
+    "name": "Non-Stick Frying Pan",
+    "description": "Premium non-stick frying pan for everyday cooking.",
+    "price": "799.00",
+    "original_price": "1499.00",
+    "discount": 50,
+    "image": "products/Non-Stick_Frying_Pan.jpeg",
+    "rating": "4.7",
+    "reviews": 344,
+    "stock": 89,
+    "created_at": "2026-08-13T06:21:45.763Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 22,
+  "fields": {
+    "category": 5,
+    "name": "Kitchen Storage Containers",
+    "description": "Airtight storage containers for keeping food fresh.",
+    "price": "467.00",
+    "original_price": "600.00",
+    "discount": 10,
+    "image": "products/Kitchen_Storage_Containers.jpeg",
+    "rating": "3.8",
+    "reviews": 123,
+    "stock": 600,
+    "created_at": "2026-08-13T06:23:13.176Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 23,
+  "fields": {
+    "category": 5,
+    "name": "Bedsheet",
+    "description": "Soft microfiber bedsheet set with attractive designs.",
+    "price": "999.00",
+    "original_price": "1999.00",
+    "discount": 50,
+    "image": "products/Bedsheet.jpeg",
+    "rating": "4.6",
+    "reviews": 65,
+    "stock": 78,
+    "created_at": "2026-08-13T06:24:31.795Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 24,
+  "fields": {
+    "category": 5,
+    "name": "LED Table Lamp",
+    "description": "Modern LED lamp ideal for study and work.",
+    "price": "899.00",
+    "original_price": "1699.00",
+    "discount": 50,
+    "image": "products/LED_Table_Lamp.jpeg",
+    "rating": "4.5",
+    "reviews": 60,
+    "stock": 12,
+    "created_at": "2026-08-13T06:26:00.681Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 25,
+  "fields": {
+    "category": 6,
+    "name": "Face Wash",
+    "description": "Gentle face wash suitable for all skin types.",
+    "price": "299.00",
+    "original_price": "599.00",
+    "discount": 50,
+    "image": "products/Face_Wash.jpeg",
+    "rating": "4.6",
+    "reviews": 267,
+    "stock": 345,
+    "created_at": "2026-08-13T06:27:36.366Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 26,
+  "fields": {
+    "category": 6,
+    "name": "Lipstick Set",
+    "description": "Long-lasting lipstick shades for daily use.",
+    "price": "499.00",
+    "original_price": "999.00",
+    "discount": 50,
+    "image": "products/Lipstick_Set.jpeg",
+    "rating": "4.7",
+    "reviews": 377,
+    "stock": 56,
+    "created_at": "2026-08-13T06:28:46.088Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 27,
+  "fields": {
+    "category": 6,
+    "name": "Perfume Spray",
+    "description": "Refreshing fragrance with long-lasting effect.",
+    "price": "699.00",
+    "original_price": "1199.00",
+    "discount": 50,
+    "image": "products/Perfume_Spray.jpeg",
+    "rating": "4.8",
+    "reviews": 600,
+    "stock": 459,
+    "created_at": "2026-08-13T06:30:04.017Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 28,
+  "fields": {
+    "category": 7,
+    "name": "Gold Plated Necklace",
+    "description": "Elegant gold-plated necklace for special occasions.",
+    "price": "1200.00",
+    "original_price": "2400.00",
+    "discount": 50,
+    "image": "products/Gold_Plated_Necklace.jpeg",
+    "rating": "4.3",
+    "reviews": 300,
+    "stock": 25,
+    "created_at": "2026-08-13T06:31:48.447Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 29,
+  "fields": {
+    "category": 7,
+    "name": "Pearl Earrings",
+    "description": "Beautiful pearl earrings with premium finish.",
+    "price": "799.00",
+    "original_price": "1499.00",
+    "discount": 50,
+    "image": "products/Pearl_Earrings.jpeg",
+    "rating": "4.4",
+    "reviews": 566,
+    "stock": 67,
+    "created_at": "2026-08-13T06:34:18.983Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 30,
+  "fields": {
+    "category": 7,
+    "name": "Bracelet Set",
+    "description": "Stylish bracelet set for daily wear.",
+    "price": "566.00",
+    "original_price": "899.00",
+    "discount": 36,
+    "image": "products/Bracelet_Set.jpeg",
+    "rating": "3.7",
+    "reviews": 32,
+    "stock": 65,
+    "created_at": "2026-08-13T06:35:25.648Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 31,
+  "fields": {
+    "category": 8,
+    "name": "Women's Stylish Handbag",
+    "description": "Spacious and fashionable handbag for everyday use.",
+    "price": "999.00",
+    "original_price": "1400.00",
+    "discount": 37,
+    "image": "products/Womens_Stylish_Handbag_Pj6kxeo.jpeg",
+    "rating": "3.2",
+    "reviews": 433,
+    "stock": 53,
+    "created_at": "2026-08-13T06:36:56.678Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 32,
+  "fields": {
+    "category": 8,
+    "name": "Sports Shoes",
+    "description": "Comfortable sports shoes designed for active lifestyles.",
+    "price": "599.00",
+    "original_price": "1356.00",
+    "discount": 67,
+    "image": "products/Sports_Shoes.jpeg",
+    "rating": "4.5",
+    "reviews": 254,
+    "stock": 56,
+    "created_at": "2026-08-13T06:38:20.271Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 33,
+  "fields": {
+    "category": 8,
+    "name": "Travel Backpack",
+    "description": "Durable travel backpack with multiple compartments.",
+    "price": "1499.00",
+    "original_price": "2877.00",
+    "discount": 56,
+    "image": "products/Travel_Backpack.jpeg",
+    "rating": "4.5",
+    "reviews": 55,
+    "stock": 126,
+    "created_at": "2026-08-13T06:39:54.197Z"
+  }
+},
+{
+  "model": "my.product",
+  "pk": 34,
+  "fields": {
+    "category": 9,
+    "name": "Smart Watch",
+    "description": "Smart watch with fitness tracking and call notifications.",
+    "price": "24999.00",
+    "original_price": "45999.00",
+    "discount": 49,
+    "image": "products/Smart_Watch.jpeg",
+    "rating": "4.9",
+    "reviews": 376,
+    "stock": 129,
+    "created_at": "2026-08-13T06:41:41.933Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 1,
+  "fields": {
+    "name": "Sakthidurai R",
+    "phone": "6578905412",
+    "address": "Chennai",
+    "total_amount": "27097.00",
+    "created_at": "2026-08-14T06:36:37.794Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 2,
+  "fields": {
+    "name": "sakthi",
+    "phone": "7305800568",
+    "address": "Chennai",
+    "total_amount": "27297.00",
+    "created_at": "2026-08-14T08:19:48.348Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 3,
+  "fields": {
+    "name": "sakthi",
+    "phone": "7305800568",
+    "address": "Chennai",
+    "total_amount": "2299.00",
+    "created_at": "2026-08-14T08:44:12.321Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 4,
+  "fields": {
+    "name": "Sakthidurai R",
+    "phone": "7305800568",
+    "address": "Chennai",
+    "total_amount": "999.00",
+    "created_at": "2026-08-14T08:52:57.817Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 5,
+  "fields": {
+    "name": "sakthi",
+    "phone": "7305846437",
+    "address": "Chennai",
+    "total_amount": "25798.00",
+    "created_at": "2026-08-16T07:47:33.024Z"
+  }
+},
+{
+  "model": "my.order",
+  "pk": 6,
+  "fields": {
+    "name": "sakthi",
+    "phone": "6789453790",
+    "address": "Chennai",
+    "total_amount": "1698.00",
+    "created_at": "2026-08-16T07:54:06.972Z"
+  }
+}
+]
